@@ -1,42 +1,19 @@
 # 🎸 Beatles by Numbers: Here Comes the Data
 
-## Overview
+## 📊 Project Files
 
-A Power BI dashboard exploring the cultural impact and commercial success of The Beatles through data visualization and storytelling.
+### Power BI Dashboard
 
-This project analyzes the band's achievements across music charts, certifications, awards, and cultural recognition.
+- [Download the Power BI Dashboard (.pbix)](./DASHBOARD_BEATLES_HERE_COMES_THE_DATA.pbix)
+- [View the Dashboard PDF](./DASHBOARD_BEATLES_HERE_COMES_THE_DATA.pdf)
 
-## Objectives
+### Data Sources
 
-- Explore The Beatles' commercial success in the UK and the US.
-- Analyze album certifications and industry recognition.
-- Visualize the band's cultural impact through key indicators.
-- Transform historical data into an interactive analytical experience.
+- [Cultural Impact Data (.xlsx)](./Beatles_Impacto_Cultural.xlsx)
+- [Dashboard Data (.xlsx)](./beatles_dashboard_dados.xlsx)
+- [Bibliography (.xlsx)](./bibliografia_beatles_impacto.xlsx)
+- [Members Data (.csv)](./membros_ficha.csv)
 
-## Tools & Technologies
+### Visual Assets
 
-- Power BI
-- Microsoft Excel
-- Data Visualization
-- Data Analysis
-- Data Storytelling
-
-## Project Files
-
-- **Power BI Dashboard:** `.pbix` file
-- **Data Sources:** Excel spreadsheets
-- **Documentation:** PDF project documentation
-- **Dashboard Previews:** Screenshots of the report pages
-
-## Dashboard Preview
-
-*Screenshots of the dashboard will be displayed here.*
-
-## Access the Project
-
-Download the `.pbix` file and open it using Power BI Desktop.
-
-## Disclaimer
-
-This project was developed for educational and portfolio purposes. Data sources are documented in the project files.
-
+![Project Visual](<./Gemini_Generated_Image (1).jpeg>)
